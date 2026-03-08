@@ -54,7 +54,7 @@ pip install pymediainfo   # optionnel mais recommandé
 
 ```bash
 # 1. Cloner le dépôt
-git clone https://github.com/VOTRE_USER/c411-uploader.git
+git clone  https://github.com/wamaprod/c411-uploader.git
 cd c411-uploader
 
 # 2. Installer les dépendances
