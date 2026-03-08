@@ -1,0 +1,62 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+*.whl
+
+# ── Environnements virtuels ───────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ── Configuration sensible ───────────────────────────────────────────────────
+# Ne jamais versionner les clés API
+config.json
+*.config.json
+secrets.json
+.env.local
+
+# ── Fichiers générés / temporaires ───────────────────────────────────────────
+*.torrent
+*.nfo
+*.log
+*.tmp
+*.bak
+/logs/
+/tmp/
+/temp/
+
+# ── Outputs de test ──────────────────────────────────────────────────────────
+/test_output/
+/scan_results/
+*.scan.json
+
+# ── IDE ───────────────────────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# ── OS ────────────────────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Distribution ─────────────────────────────────────────────────────────────
+*.spec
+/dist/
+/release/
